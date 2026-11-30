@@ -1,0 +1,19 @@
+mysql-common_8.3.0-1ubuntu22.04_amd64.deb
+mysql-community-client-plugins_8.3.0-1ubuntu22.04_amd64.deb
+libmysqlclient23_8.3.0-1ubuntu22.04_amd64.deb
+libmysqlclient-dev_8.3.0-1ubuntu22.04_amd64.deb
+mysql-community-client-core_8.3.0-1ubuntu22.04_amd64.deb
+mysql-community-client_8.3.0-1ubuntu22.04_amd64.deb
+libmecab2_0.996-14build9_amd64.deb (ubuntu.pkgs.org)
+mysql-community-server-core_8.3.0-1ubuntu22.04_amd64.deb
+mysql-client_8.3.0-1ubuntu22.04_amd64.deb
+mysql-community-server_8.3.0-1ubuntu22.04_amd64.deb
+libjson-perl_4.04000-1_all.deb (ubuntu.pkgs.org)
+mecab-utils_0.996-14build9_amd64.deb (ubuntu.pkgs.org)
+mecab-ipadic_2.7.0-20070801+main-3_all.deb (ubuntu.pkgs.org)
+mecab-ipadic-utf8_2.7.0-20070801+main-3_all.deb (ubuntu.pkgs.org)
+mysql-community-test_8.3.0-1ubuntu22.04_amd64.deb
+mysql-community-test-debug_8.3.0-1ubuntu22.04_amd64.deb
+mysql-community-server-debug_8.3.0-1ubuntu22.04_amd64.deb
+mysql-testsuite_8.3.0-1ubuntu22.04_amd64.deb
+mysql-server_8.3.0-1ubuntu22.04_amd64.deb

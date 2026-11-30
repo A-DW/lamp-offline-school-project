@@ -1,0 +1,11 @@
+libapr1_1.7.0-8ubuntu0.22.04.1_amd64.deb
+libaprutil1_1.6.1-5ubuntu4.22.04.2_amd64.deb
+libaprutil1-dbd-sqlite3_1.6.1-5ubuntu4.22.04.2_amd64.deb
+libaprutil1-ldap_1.6.1-5ubuntu4.22.04.2_amd64.deb
+liblua5.3-0_5.3.6-1build1_amd64.deb
+mailcap_3.70nmu1ubuntu1_all.deb
+mime-support_3.66_all.deb
+apache2-data_2.4.52-1ubuntu4.9_all.deb
+apache2-utils_2.4.52-1ubuntu4.9_amd64.deb
+apache2-bin_2.4.52-1ubuntu4.9_amd64.deb
+apache2_2.4.52-1ubuntu4.9_amd64.deb
