@@ -1,8 +1,14 @@
 # LAMP Offline: Installing a LAMP Stack on an Ubuntu Server Without Internet
 
-A school project built at Escola Profissional Val do Rio (class TGEIO22, Group 4) while learning Ubuntu and Linux. It documents how to install a **LAMP** stack (Linux, Apache2, MySQL, PHP) plus **phpMyAdmin** on a server with **no Internet access**, using a USB drive as the source of every `.deb` package.
+A **group project** (Group 4, class TGEIO22) built at Escola Profissional Val do Rio while learning Ubuntu and Linux. It documents how to install a **LAMP** stack (Linux, Apache2, MySQL, PHP) plus **phpMyAdmin** on a server with **no Internet access**, using a USB drive as the source of every `.deb` package.
 
 > Educational project. The credentials below are the lab values used in class. Do not reuse them in production.
+
+## Authors
+Group 4, class TGEIO22:
+- Duarte Alves (n.º 5309)
+- Tiago Pires (n.º 5324)
+- Vasco Teixeira (n.º 5405)
 
 ## Repository layout
 ```text
