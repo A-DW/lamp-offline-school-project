@@ -4,12 +4,6 @@ A **group project** (Group 4, class TGEIO22) built at Escola Profissional Val do
 
 > Educational project. The credentials below are the lab values used in class. Do not reuse them in production.
 
-## Authors
-Group 4, class TGEIO22:
-- Duarte Alves (n.º 5309)
-- Tiago Pires (n.º 5324)
-- Vasco Teixeira (n.º 5405)
-
 ## Repository layout
 ```text
 .
